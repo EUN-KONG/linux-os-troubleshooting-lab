@@ -2,3 +2,4 @@
 /.agent/
 secret.key
 /agent-app-leak*.zip
+__pycache__/
