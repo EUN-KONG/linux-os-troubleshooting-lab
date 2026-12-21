@@ -1,0 +1,4 @@
+# 실습 중 생성되는 키와 로그, 과제 원본은 로컬에만 보관합니다.
+/.agent/
+secret.key
+/agent-app-leak*.zip
